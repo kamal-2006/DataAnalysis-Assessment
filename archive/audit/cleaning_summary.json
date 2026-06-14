@@ -1,0 +1,14 @@
+{
+    "original_rows": 1810,
+    "blank_rows_removed": 25,
+    "meaningless_rows_removed": 67,
+    "exact_duplicates_removed": 0,
+    "near_duplicates_detected": 1524,
+    "duplicate_groups_created": 194,
+    "missing_timestamps": 213,
+    "missing_ratings": 389,
+    "app_reviews_missing_ratings": 118,
+    "rating_text_mismatches": 9,
+    "final_cleaned_rows": 1718,
+    "final_deduplicated_rows": 194
+}

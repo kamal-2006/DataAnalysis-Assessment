@@ -1,0 +1,123 @@
+=========================================================
+INITIAL DATA AUDIT REPORT
+Dataset: customer_feedback_raw.csv
+Date: 2026-06-14
+=========================================================
+
+1. Dataset Overview
+-------------------
+Rows: 1810
+Columns: 5
+Column Names: id, timestamp, source, rating, feedback_text
+Data Types: 
+- id: integer
+- timestamp: string/object
+- source: string/object
+- rating: float
+- feedback_text: string/object
+
+2. Random Sample Observations
+-----------------------------
+A review of 20 random rows (e.g. sample seed 42) indicates the following immediate issues:
+- Missing Values: Several observations have missing timestamps or lacking rating scores.
+- Synthetic/Template Text: Texts contain strangely formatted suffixes like "Agent Meera was handling it" or "(order #12345)" suggesting templated, synthetic, or artificially inflated entries.
+- Mixed Date Formats: We observe text-based dates ("March 11, 2024"), ISO-like dates ("2024-03-16 13:59:53"), and slashed variants ("03/08/2024").
+- Ambiguous Text: Entries like "meh" or just empty strings.
+
+3. Missing Data Analysis
+------------------------
+- id: 0 missing (0.0%)
+- timestamp: 223 missing (12.3%)
+- source: 0 missing (0.0%)
+- rating: 439 missing (24.2%)
+- feedback_text: 10 missing (0.55%)
+
+Assessment of missingness:
+- Ratings: High missingness (24.2%). While expected for `support_ticket` and `survey_comment`, we identified 133 `app_store_review` records missing a rating. This is highly suspicious as App Store reviews inherently require a star rating.
+- Timestamps: 12.3% of rows are completely missing a timestamp. 
+- Feedback Text: 10 Null rows, but there are also rows containing only whitespace. 
+
+4. Timestamp Analysis
+---------------------
+Unique Formats Detected (Mixed Formats):
+- "Jan 8 2024"
+- "06-Jan-24"
+- "03/08/2024" (Ambiguous MM/DD/YYYY vs DD/MM/YYYY)
+- "21/02/2024" (Explicit DD/MM/YYYY)
+- "2024-02-20 07:37:32"
+- "March 23, 2024"
+
+Reliability: The timestamps currently CANNOT be trusted for trend analysis until standardized. Ambiguous values like `03/08/2024` combined with different global formats may cause massive distortions if parsed blindly. Blank values (12%) will also hinder time-series aggregation.
+
+5. Source Investigation
+-----------------------
+Distinct Values:
+- app_store_review: 666
+- support_ticket: 573
+- survey_comment: 571
+
+Assessment:
+The values align perfectly with the expected predefined list. No typos, trailing spaces, or capitalization irregularities were found in this column.
+
+6. Rating Investigation
+-----------------------
+Distinct values detected: [NaN, 1.0, 2.0, 3.0, 4.0, 5.0]
+- No ratings outside the 1-5 boundary limits.
+- No non-numeric categorical ratings (except Missing/NaN).
+
+Consistency Check:
+A deeper look into rating logic revealed 5-star ratings with severe negative / sarcastic feedback. 
+Example (ID 2529): "Oh great, crashed again right at checkout, just love it" (Rating: 5.0).
+There are at least 16 instances matching explicit negative keywords under a 5.0 rating score.
+
+7. Duplicate Analysis
+---------------------
+- Exact Duplicates (All columns identical): 0 rows.
+- Exact Duplicate Feedback Text: 712 occurrences.
+- Near Duplicates: Stripping trailing modifiers (e.g., " - my pizza order in Kolkata" or "(order #12345)" or "Agent Meera...") reveals that 1,496 rows are effectively duplicates of a few core template messages.
+Example Core Message: "Best delivery service in my city, never had an issue" appears 48 times underneath different IDs and timestamps.
+
+8. Feedback Quality Analysis
+----------------------------
+We identified a significant amount of extremely poor quality or meaningless feedback:
+- Blank / Whitespace messages (6 rows of just spaces/tabs).
+- Extremely short meaningless messages: "meh" (38 instances).
+- Placeholder / Emoji-only messages: "😡😡😡😡" (7 instances), "...." (4 instances), "👍" (4 instances).
+
+9. Business Logic Issues
+------------------------
+- Logical Contradictions: Sarcastic 5-star ratings where users report an app crash or missing delivery items. Relying solely on the rating figure will misrepresent actual customer satisfaction.
+- Impossible Meta-data: App Store Review sources without associated Ratings.
+- Over-representation by Template: Because of the synthetic suffixes, an explicit issue (like "Login button does nothing") might appear heavily inflated within support tickets due to the duplicate generation.
+
+10. Potential Dataset Traps
+---------------------------
+-> Trap 1: Hidden Near-Duplicates
+Evidence: Nearly 80% of the dataset derives from ~30 core templates disguised by random prefixes/suffixes (e.g., "(order #251141)").
+Recommended Handling: Strip known suffixes using a RegEx pipeline and deduplicate based on core text to avoid artificial inflation of certain text sentiment clusters.
+
+-> Trap 2: Sarcastic Positive Reviews
+Evidence: 5-star rows stating "Order marked delivered but nothing arrived at my place".
+Recommended Handling: Utilize a pre-trained sentiment analyzer on the text to flag discrepancies between rating and text sentiment. Route these for manual review or rely on the text sentiment rather than the star score.
+
+-> Trap 3: Ambiguous Date Parsing
+Evidence: 03/08/2024 coexisting with 21/02/2024.
+Recommended Handling: Use `dateutil` with a specific `dayfirst=True` / `False` heuristic based on proximity, or drop ambiguous dates if they cannot be reconciled. Do not rely entirely on `pd.to_datetime` without strict formatting.
+
+-> Trap 4: Rating-less App Reviews
+Evidence: 133 app_store_review rows completely lack ratings.
+Recommended Handling: Flag these records as potentially anomalous/corrupted data entry since an app store requires a rating.
+
+11. Cleaning Recommendations
+----------------------------
+1. Data Removal: 
+   - Drop rows with meaningless feedback text ("meh", "....", "👍", whitespace) as they offer no actionable business value.
+   - Drop the 10 rows with strictly NULL `feedback_text`.
+2. Standardization: 
+   - Parse `timestamp` applying a robust fallback mechanism, creating a unified `YYYY-MM-DD HH:MM:SS` format.
+   - Clean `feedback_text` by stripping out randomized IDs (`(order #xyz)`), Location strings (`- my pizza order in...`), and Agent strings to allow accurate TF-IDF/NLP work.
+3. Imputation / Conversions:
+   - Convert whitespace strings back to NULL before dropping.
+   - Leave Ratings as NULL for survey comments (expected), but escalate the missing App Store ratings.
+4. Deduplication:
+   - Perform a deduplication on the 'clean' feedback text array, retaining the first occurrence. This dataset is flooded with artificially generated duplicates that will distort downstream analytics.

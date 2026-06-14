@@ -1,0 +1,25 @@
+=========================================================
+DATA QUALITY SUMMARY REPORT
+=========================================================
+1. Dataset Overview
+- Original row count: 1810
+- Final row count: 194
+
+2. Duplicate Handling Summary
+- Exact/Normalized duplicate rows removed: 1524
+
+3. Feedback Cleaning Summary
+- Rows removed due to empty/meaningless/noise: 92
+
+4. Source Validation Summary
+- Invalid sources converted to 'unknown': 0
+
+5. Rating Validation Summary
+- Valid ratings (1-5): 155
+- Invalid ratings converted to NULL: 0
+
+6. Final Dataset Statistics
+- Final cleaned row count: 194
+- Total rows removed during cleaning: 1616
+- Data retention percentage: 10.72%
+=========================================================

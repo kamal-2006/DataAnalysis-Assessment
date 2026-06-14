@@ -1,0 +1,283 @@
+id,timestamp,source,rating,feedback_text,sentiment,sentiment,category,summary
+2355,2024-01-05 00:00:00,support_ticket,2.0,"Items were missing from my delivery, got only half the order. This is the second time.",negative,negative,Delivery,"Items were missing from my delivery, got only half the order"
+1781,2024-02-01 21:53:22,support_ticket,3.0,Why is there a service fee I never agreed to on my bill. This is the second time.,negative,neutral,Billing,Why is there a service fee I never agreed to on my bill
+1340,2024-02-10 14:46:33,app_store_review,1.0,The invoice amount does not match what the app showed me. This is the third time.!!!!,neutral,negative,Billing,The invoice amount does not match what the app showed me
+1942,2024-02-15 00:00:00,survey_comment,3.0,Coupon SAVE50 did not apply at checkout and I paid full price. This is the first time.,neutral,neutral,Billing,Coupon SAVE50 did not apply at checkout and I paid full price
+2453,2024-01-26 02:10:09,support_ticket,2.0,"Package was left at the wrong door, I never received it. This is the third time.",negative,negative,Delivery,"Package was left at the wrong door, I never received it"
+1018,2024-01-02 02:57:02,support_ticket,3.0,Customer care kept me on hold for 40 minutes then disconnected. This is the first time.,positive,negative,Staff/Support,Customer care kept me on hold for 40 minutes then disconnected
+2326,2024-03-11 00:00:00,survey_comment,1.0,Waited two hours and the order was finally cancelled by the app. This is the third time.,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+1887,2024-12-02 00:00:00,app_store_review,2.0,The invoice amount does not match what the app showed me. This is the third time.,neutral,negative,Billing,The invoice amount does not match what the app showed me
+2458,2024-03-26 00:00:00,app_store_review,1.0,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP. THIS IS THE THIRD TIME.",neutral,negative,Billing,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP"
+2149,2024-02-25 00:00:00,app_store_review,1.0,Why is there a service fee I never agreed to on my bill. This is the fourth time.,negative,negative,Billing,Why is there a service fee I never agreed to on my bill
+1909,2024-01-13 00:00:00,survey_comment,2.0,Waited two hours and the order was finally cancelled by the app. This is the fourth time.,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+1216,2024-09-02 00:00:00,app_store_review,2.0,"My refund still hasn't cooome after 10 days, this is ridiculous. This is the second time.",negative,negative,Billing,"My refund still hasn't cooome after 10 days, this is ridiculous"
+1752,2024-02-04 00:00:00,app_store_review,2.0,My order arrived almost an hour late and the food was cold. This is the third time.,neutral,negative,Delivery,My order arrived almost an hour late and the food was cold
+1264,2024-11-01 00:00:00,support_ticket,1.0,"My refund still hasn't come after 10 days, this is ridiculous. This is the fourth time.",negative,negative,Billing,"My refund still hasn't come after 10 days, this is ridiculous"
+1441,2024-01-18 00:00:00,survey_comment,3.0,Delivery person was rude and threw the bag on the floor. This is the second time.,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1166,2024-03-11 10:46:55,app_store_review,5.0,"Best delivery service in my city, never had an issue - my sushi ooorder in Hyderabad",positive,positive,Delivery,"Best delivery service in my city, never had an issue - my sushi ooorder in Hyderabad"
+1106,2024-05-03 00:00:00,app_store_review,1.0,Payment failed but money got deducted from my account. This is the first time.!!!!,negative,negative,Billing,Payment failed but money got deducted from my account
+2331,2024-01-27 00:00:00,survey_comment,2.0,The invoice amount does not match what the app showed me. This is the fourth time.!!!!,neutral,negative,Billing,The invoice amount does not match what the app showed me
+1025,2024-01-03 00:00:00,app_store_review,2.0,"Double deduction on my card for order, need this reversed asap. This is the second time.",neutral,negative,Billing,"Double deduction on my card for order, need this reversed asap"
+1657,2024-03-04 00:00:00,support_ticket,3.0,Delivery person was rude and threw the bag on the floor. This is the third time.,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+2366,2024-03-03 00:00:00,survey_comment,1.0,Why is there a service fee I never agreed to on my bill. This is the first time.,negative,negative,Billing,Why is there a service fee I never agreed to on my bill
+2801,2024-02-25 00:00:00,app_store_review,1.0,Why is there a service fee I never agreed to on my bill. This is the fourth time..,negative,negative,Billing,Why is there a service fee I never agreed to on my bill
+1746,2024-03-22 00:00:00,support_ticket,2.0,Delivery person was rude and threw the bag on the floor. This is the fourth time.!!!!,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1365,2024-01-17 00:00:00,support_ticket,1.0,My order arrived almost an hour late and the food was cold. This is the fourth time.,neutral,negative,Delivery,My order arrived almost an hour late and the food was cold
+2389,2024-02-14 00:00:00,support_ticket,1.0,The invoice amount does not match what the app showed me. This is the fourth time.,neutral,negative,Billing,The invoice amount does not match what the app showed me
+2433,2024-01-10 00:00:00,survey_comment,3.0,The store staff was friendly when I picked up my order. This is the fourth time.,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+1487,2024-02-05 09:58:38,app_store_review,2.0,The invoice amount does not match what the app showed me. This is the second time.,neutral,negative,Billing,The invoice amount does not match what the app showed me
+2197,2024-03-12 00:00:00,support_ticket,2.0,Chat support gave me copy paste answers that did not help. This is the second time.,positive,negative,Staff/Support,Chat support gave me copy paste answers that did not help
+2404,2024-01-14 00:00:00,survey_comment,1.0,"My refund still hasn't come after 10 days, this is ridiculous. This is the second time.",negative,negative,Billing,"My refund still hasn't come after 10 days, this is ridiculous"
+1952,2024-01-18 00:00:00,app_store_review,3.0,"I was charged twice for the same order, please refund the extra amount. This is the second time.",positive,negative,Billing,"I was charged twice for the same order, please refund the extra amount"
+1873,2024-02-22 00:00:00,support_ticket,1.0,"ITEMS WERE MISSING FROM MY DELIVERY, GOT ONLY HALF THE ORDER. THIS IS THE THIRD TIME.",negative,negative,Delivery,"ITEMS WERE MISSING FROM MY DELIVERY, GOT ONLY HALF THE ORDER"
+1211,2024-01-11 00:00:00,app_store_review,2.0,Coupon SAVE50 did not apply at checkout and I paid full price. This is the fourth time.,neutral,negative,Billing,Coupon SAVE50 did not apply at checkout and I paid full price
+2168,2024-03-01 00:00:00,support_ticket,1.0,Waited two hours and the order was finally cancelled by the app. This is the fourth time.!!!!,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+1366,2024-01-23 00:00:00,app_store_review,2.0,Order marked delivered but nothing arrived at my place. This is the fourth time.,neutral,negative,Other,Order marked delivered but nothing arrived at my place
+2489,2024-03-08 00:00:00,support_ticket,5.0,"Five stars, the app is fantastic and reliable (ooorder #388628)",positive,positive,App Bug,"Five stars, the app is fantastic and reliable (oo)"
+1222,2024-11-02 00:00:00,survey_comment,2.0,Search bar shows no results even for items that exist. This is the fourth time.,negative,negative,App Bug,Search bar shows no results even for items that exist
+1467,2024-02-24 00:00:00,support_ticket,2.0,Search bar shows no results even for items that exist. This is the second time.,negative,negative,App Bug,Search bar shows no results even for items that exist
+2798,2024-03-16 00:00:00,app_store_review,3.0,Thank you to thewho handled my complaint so well. This is the fourth time.,positive,neutral,Other,Thank you to thewho handled my complaint so well
+1071,2024-03-09 00:00:00,app_store_review,2.0,Coupon SAVE50 did not apply at checkout and I paid full price.,neutral,negative,Billing,Coupon SAVE50 did not apply at checkout and I paid full price
+1478,2024-01-02 00:00:00,survey_comment,1.0,Notifications stopped working after the update. This is the fourth time.,negative,negative,App Bug,Notifications stopped working after the update
+1458,2024-02-17 00:00:00,survey_comment,3.0,App stuck on loading screen for 5 minutes then closed. This is the fourth time.,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+2377,2024-02-25 00:00:00,app_store_review,3.0,"My refund still hasn't come after 10 days, this is ridiculous!!!!",negative,negative,Billing,"My refund still hasn't come after 10 days, this is ridiculous"
+1121,2024-01-23 16:35:53,support_ticket,2.0,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP.",neutral,negative,Billing,"DOUBLE DEDUCTION ON MY CARD FOR ORDER, NEED THIS REVERSED ASAP"
+2147,2024-09-02 00:00:00,survey_comment,1.0,Waited two hours and the order was finally cancelled by the app!!!!,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+1621,2024-01-01 00:00:00,survey_comment,3.0,"I was charged twice for the same order, please refund the extra amount",positive,negative,Billing,"I was charged twice for the same order, please refund the extra amount"
+2195,2024-02-11 00:00:00,support_ticket,2.0,"Items were missing frooom my delivery, got only half the order.",negative,negative,Delivery,"Items were missing frooom my delivery, got only half the order"
+2189,2024-01-25 22:45:47,app_store_review,2.0,App stuck on loading screen for 5 minutes then closed. This is the third time.,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+1763,2024-02-08 23:49:52,survey_comment,2.0,App keeps crashing every time I open the cart. This is the second time.,neutral,negative,App Bug,App keeps crashing every time I open the cart
+2114,2024-01-21 00:00:00,survey_comment,2.0,"My refund still hasn't cooome after 10 days, this is ridiculous",negative,negative,Billing,"My refund still hasn't cooome after 10 days, this is ridiculous"
+2478,2024-02-17 00:00:00,survey_comment,3.0,Notifications stopped working after the update. This is the first time.,negative,neutral,App Bug,Notifications stopped working after the update
+2288,2024-01-14 00:00:00,app_store_review,2.0,Notifications stopped working after the update. This is the second time.,negative,negative,App Bug,Notifications stopped working after the update
+2063,2024-02-08 00:00:00,app_store_review,1.0,Login button does nothing on the latest update. This is the third time.,neutral,negative,App Bug,Login button does nothing on the latest update
+1176,2024-03-24 00:00:00,support_ticket,3.0,"Package was left at the wrong door, I never received it.!!!!",negative,negative,Delivery,"Package was left at the wrong door, I never received it"
+1101,2024-02-04 00:00:00,survey_comment,3.0,Food was spilled all over the bag when it reached me. This is the second time.,positive,negative,Delivery,Food was spilled all over the bag when it reached me
+2584,2024-03-18 00:00:00,support_ticket,2.0,Login keeps failing and when I finally got in the coupon did not apply either,negative,negative,App Bug,Login keeps failing and when I finally got in the coupon did not apply either
+2075,2024-04-01 00:00:00,app_store_review,1.0,Coupon SAVE50 did not apply at checkout and I paid full price,neutral,negative,Billing,Coupon SAVE50 did not apply at checkout and I paid full price
+1313,2024-03-13 00:00:00,support_ticket,4.0,"Super easy to use and quick checkout, well done team. This is the second time.",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+2519,2024-02-25 00:00:00,app_store_review,5.0,"Brilliant, my refund is 'on the way' for the third week now, lovely!!!!",positive,negative,Billing,"Brilliant, my refund is 'on the way' for the third week now, lovely"
+1846,2024-01-22 00:00:00,app_store_review,3.0,Customer care kept me on hold for 40 minutes then disconnected.,positive,negative,Staff/Support,Customer care kept me on hold for 40 minutes then disconnected
+1636,2024-03-18 00:00:00,survey_comment,3.0,Driver could not find my building and just cancelled. This is the fourth time.,negative,negative,Delivery,Driver could not find my building and just cancelled
+1776,2024-01-04 00:00:00,app_store_review,5.0,"Five stars, the app is fantastic and reliable. This is the first time.",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+2380,2024-01-23 00:00:00,app_store_review,4.0,"Super easy to use and quick checkout, well done team. This is the fourth time.",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+1401,2024-02-04 00:00:00,survey_comment,3.0,"My refund still hasn't come after 10 days, this is ridiculous.",negative,negative,Billing,"My refund still hasn't come after 10 days, this is ridiculous"
+2371,2024-09-02 00:00:00,support_ticket,4.0,"Great experience overall, food always fresh. This is the first time.",positive,positive,Other,"Great experience overall, food always fresh"
+2426,2024-02-20 21:04:49,support_ticket,5.0,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM. THIS IS THE THIRD TIME.",positive,positive,Billing,"SUPER EASY TO USE AND QUICK CHECKOUT, WELL DONE TEAM"
+2286,2024-03-28 21:50:39,app_store_review,5.0,"Best delivery service in my city, never had an issue (ooorder #847204)",positive,positive,Delivery,"Best delivery service in my city, never had an issue (oo)"
+1719,2024-01-14 00:00:00,app_store_review,1.0,"ITEMS WERE MISSING FROM MY DELIVERY, GOT ONLY HALF THE ORDER.",negative,negative,Delivery,"ITEMS WERE MISSING FROM MY DELIVERY, GOT ONLY HALF THE ORDER"
+2436,2024-03-21 00:00:00,survey_comment,4.0,"Great experience overall, food always fresh. This is the fourth time.",positive,positive,Other,"Great experience overall, food always fresh"
+1460,2024-01-03 00:00:00,support_ticket,3.0,THE NEW VERSION DRAINS MY BATTERY SO FAST. THIS IS THE FIRST TIME.,neutral,positive,App Bug,THE NEW VERSION DRAINS MY BATTERY SO FAST
+2209,2024-12-01 00:00:00,app_store_review,1.0,The invoice amount does not match what the app showed me.!!!!,neutral,negative,Billing,The invoice amount does not match what the app showed me
+2502,2024-03-04 00:00:00,app_store_review,4.0,"Fantastic service, only took two hours for cold food, amazing",positive,positive,Delivery,"Fantastic service, only took two hours for cold food, amazing"
+1124,2024-11-01 00:00:00,survey_comment,3.0,Food was spilled all over the bag when it reached me. This is the fourth time.,positive,negative,Delivery,Food was spilled all over the bag when it reached me
+1647,2024-03-05 00:00:00,app_store_review,5.0,"Love this app, ordering is so smooth and fast. This is the third time.",positive,positive,App Bug,"Love this app, ordering is so smooth and fast"
+1890,2024-03-15 00:00:00,app_store_review,2.0,Login button does nothing on the latest update. This is the first time.,neutral,negative,App Bug,Login button does nothing on the latest update
+1362,2024-02-06 00:00:00,support_ticket,4.0,"Great experience overall, food always fresh. This is the third time.",positive,positive,Other,"Great experience overall, food always fresh"
+1406,2024-01-04 00:00:00,survey_comment,2.0,Payment failed but money got deducted from my account. This is the fourth time.,negative,negative,Billing,Payment failed but money got deducted from my account
+1390,2024-02-01 00:00:00,app_store_review,2.0,Nobody from support replied to my three emails. This is the third time.,positive,negative,Staff/Support,Nobody from support replied to my three emails
+1444,2024-02-14 00:00:00,app_store_review,2.0,The supportvery helpful and solved my issue quickly. This is the second time.,positive,positive,Staff/Support,The supportvery helpful and solved my issue quickly
+1239,2024-02-01 00:00:00,survey_comment,1.0,"Double deduction on my card for order, need this reversed asap",neutral,negative,Billing,"Double deduction on my card for order, need this reversed asap"
+1684,2024-02-16 00:00:00,app_store_review,1.0,Got charged for a subscription I cancelled last month. This is the fourth time.,negative,negative,Billing,Got charged for a subscription I cancelled last month
+1661,2024-02-01 06:40:19,survey_comment,5.0,"Love this app, ordering is so smooth and fast. This is the second time.",positive,positive,App Bug,"Love this app, ordering is so smooth and fast"
+2256,2024-01-18 00:00:00,support_ticket,1.0,Driver could not find my building and just cancelled. This is the first time.,negative,negative,Delivery,Driver could not find my building and just cancelled
+1750,2024-01-11 00:00:00,survey_comment,2.0,The new version drains my battery so fast. This is the third time.,neutral,positive,App Bug,The new version drains my battery so fast
+1107,2024-01-20 00:00:00,app_store_review,2.0,Order marked delivered but nothing arrived at my place. This is the first time.,neutral,negative,Other,Order marked delivered but nothing arrived at my place
+2566,2024-03-26 00:00:00,app_store_review,1.0,App crashed during payment and then it still deducted money from my card,neutral,negative,Billing,App crashed during payment and then it still deducted money from my card
+1163,2024-01-05 21:39:46,survey_comment,2.0,The map screen freezes and I cannot place an order. This is the second time.,neutral,negative,App Bug,The map screen freezes and I cannot place an order
+2336,2024-03-23 00:00:00,support_ticket,3.0,The supportvery helpful and solved my issue quickly. This is the third time.,positive,positive,Staff/Support,The supportvery helpful and solved my issue quickly
+1026,2024-03-22 00:00:00,support_ticket,1.0,Payment failed but money got deducted from my account. This is the first time.,negative,negative,Billing,Payment failed but money got deducted from my account
+1123,2024-03-15 00:00:00,support_ticket,2.0,"I was charged twice for the same order, please refund the extra amount!!!!",positive,negative,Billing,"I was charged twice for the same order, please refund the extra amount"
+2279,2024-01-02 00:00:00,survey_comment,5.0,"Five stars, the app is fantastic and reliable. This is the second time.!!!!",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+1471,2024-01-13 01:58:49,app_store_review,2.0,The map screen freezes and I cannot place an order. This is the third time.,neutral,negative,App Bug,The map screen freezes and I cannot place an order
+1399,2024-02-17 11:52:55,app_store_review,2.0,The supportvery helpful and solved my issue quickly. This is the fourth time.,positive,positive,Staff/Support,The supportvery helpful and solved my issue quickly
+1506,2024-02-19 00:00:00,app_store_review,3.0,App stuck on loading screen for 5 minutes then closed. This is the second time.,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+1072,2024-01-02 00:00:00,app_store_review,1.0,Payment failed but money got deducted from my account. This is the third time.,negative,negative,Billing,Payment failed but money got deducted from my account
+1201,2024-01-28 00:00:00,app_store_review,3.0,The map screen freezes and I cannot place an order. This is the fourth time.,neutral,negative,App Bug,The map screen freezes and I cannot place an order
+1435,2024-02-20 00:00:00,survey_comment,1.0,Waited two hours and the order was finally cancelled by the app.,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+1075,2024-03-14 15:05:30,app_store_review,2.0,Waited twooo hours and the order was finally cancelled by the app,negative,negative,App Bug,Waited twooo hours and the order was finally cancelled by the app
+1623,2024-01-25 00:00:00,app_store_review,2.0,SEARCH BAR SHOWS NO RESULTS EVEN FOR ITEMS THAT EXIST. THIS IS THE FIRST TIME.,negative,negative,App Bug,SEARCH BAR SHOWS NO RESULTS EVEN FOR ITEMS THAT EXIST
+2254,2024-02-13 00:00:00,app_store_review,3.0,"My refund still hasn't come after 10 days, this is ridiculous",negative,negative,Billing,"My refund still hasn't come after 10 days, this is ridiculous"
+2530,2024-02-28 00:00:00,app_store_review,4.0,"BRILLIANT, MY REFUND IS 'ON THE WAY' FOR THE THIRD WEEK NOW, LOVELY",positive,negative,Billing,"BRILLIANT, MY REFUND IS 'ON THE WAY' FOR THE THIRD WEEK NOW, LOVELY"
+1493,2024-02-09 00:00:00,support_ticket,1.0,"Items were missing from my delivery, got only half the order",negative,negative,Delivery,"Items were missing from my delivery, got only half the order"
+2224,2024-10-01 00:00:00,support_ticket,3.0,App stuck on loading screen for 5 minutes then closed,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+2710,2024-01-18 00:00:00,app_store_review,5.0,Order marked delivered but nothing arrived at my place,neutral,positive,Other,Order marked delivered but nothing arrived at my place
+1054,2024-01-27 00:00:00,app_store_review,2.0,The store staff was friendly when I picked up my order,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+1436,2024-02-06 00:00:00,survey_comment,4.0,"Great experience overall, food always fresh",positive,positive,Other,"Great experience overall, food always fresh"
+1689,2024-02-24 00:00:00,app_store_review,2.0,The invoice amount does not match what the app showed me,neutral,negative,Billing,The invoice amount does not match what the app showed me
+1801,2024-01-12 00:00:00,app_store_review,2.0,Search bar shows no results even for items that exist,negative,negative,App Bug,Search bar shows no results even for items that exist
+2437,2024-01-12 00:00:00,app_store_review,2.0,"Cannot add address, the save button is greyed out.!!!!",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+1508,2024-03-21 00:00:00,app_store_review,3.0,"PACKAGE WAS LEFT AT THE WRONG DOOR, I NEVER RECEIVED IT.",negative,negative,Delivery,"PACKAGE WAS LEFT AT THE WRONG DOOR, I NEVER RECEIVED IT"
+2384,2024-03-26 09:12:43,survey_comment,2.0,The new version drains my battery so fast.,neutral,positive,App Bug,The new version drains my battery so fast
+2069,2024-03-23 00:00:00,app_store_review,4.0,"Love this app, ordering is so smooth and fast",positive,positive,App Bug,"Love this app, ordering is so smooth and fast"
+2039,2024-02-13 00:00:00,app_store_review,2.0,The new version drains my battery so fast,neutral,positive,App Bug,The new version drains my battery so fast
+1544,2024-02-24 00:00:00,support_ticket,2.0,Delivery person was rude and threw the bag on the floor,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1882,2024-01-06 00:03:42,support_ticket,1.0,Notifications stopped working after the update.,negative,negative,App Bug,Notifications stopped working after the update
+1891,2024-01-18 00:00:00,app_store_review,4.0,"Great experience overall, food always fresh.!!!!",positive,positive,Other,"Great experience overall, food always fresh"
+2100,2024-01-04 00:00:00,app_store_review,2.0,The supportvery helpful and solved my issue quickly.!!!!,positive,positive,Staff/Support,The supportvery helpful and solved my issue quickly
+1560,2024-03-02 12:17:09,app_store_review,4.0,"Super easy to use and quick checkout, well done team!!!!",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+1235,2024-03-22 00:00:00,survey_comment,2.0,GOT CHARGED FOR A SUBSCRIPTION I CANCELLED LAST MONTH.,negative,negative,Billing,GOT CHARGED FOR A SUBSCRIPTION I CANCELLED LAST MONTH
+1495,2024-01-17 00:00:00,support_ticket,4.0,"Super easy to use and quick checkout, well done team.",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+1501,2024-01-28 00:00:00,survey_comment,3.0,My order arrived almost an hour late and the food was cold.,neutral,negative,Delivery,My order arrived almost an hour late and the food was cold
+1447,2024-02-10 00:00:00,support_ticket,1.0,Login button does nothing on the latest update,neutral,negative,App Bug,Login button does nothing on the latest update
+1712,2024-02-21 00:00:00,support_ticket,2.0,"Package was left at the wrong door, I never received it",negative,negative,Delivery,"Package was left at the wrong door, I never received it"
+1867,2024-03-22 07:11:04,support_ticket,2.0,Nobody from support replied to my three emails.,positive,negative,Staff/Support,Nobody from support replied to my three emails
+1038,2024-02-04 00:00:00,survey_comment,2.0,Chat support gave me copy paste answers that did not help.,positive,negative,Staff/Support,Chat support gave me copy paste answers that did not help
+2680,2024-09-02 00:00:00,survey_comment,1.0,"Mera refund abhi tak nahi aaya, bahut bura service hai",neutral,negative,Billing,"Mera refund abhi tak nahi aaya, bahut bura service hai"
+1113,2024-02-25 00:00:00,app_store_review,3.0,Order marked delivered but nothing arrived at my place.,neutral,neutral,Other,Order marked delivered but nothing arrived at my place
+1504,2024-01-18 00:00:00,survey_comment,3.0,My order arrived almost an hour late and the food was cold,neutral,negative,Delivery,My order arrived almost an hour late and the food was cold
+1195,2024-01-24 00:00:00,app_store_review,1.0,Delivery person was rude and threw the bag on the floor.,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1759,2024-02-21 00:00:00,support_ticket,2.0,App keeps crashing every time I open the cart,neutral,negative,App Bug,App keeps crashing every time I open the cart
+1141,2024-01-11 00:00:00,support_ticket,1.0,Got charged for a subscription I cancelled last month,negative,negative,Billing,Got charged for a subscription I cancelled last month
+1815,2024-02-08 01:58:52,survey_comment,5.0,"Great experience overall, food always fresh.",positive,positive,Other,"Great experience overall, food always fresh"
+2758,2024-03-12 00:00:00,support_ticket,5.0,"Looove this app, ordering is so smooth and fast",neutral,positive,App Bug,"Looove this app, ordering is so smooth and fast"
+1597,2024-02-26 00:00:00,app_store_review,2.0,Chat support gave me copy paste answers that did not help,positive,negative,Staff/Support,Chat support gave me copy paste answers that did not help
+1600,2024-01-18 00:00:00,app_store_review,1.0,App keeps crashing every time I open the cart.!!!!,neutral,negative,App Bug,App keeps crashing every time I open the cart
+1207,2024-03-24 00:00:00,app_store_review,2.0,App keeps crashing every time I ooopen the cart,neutral,negative,App Bug,App keeps crashing every time I ooopen the cart
+1668,2024-01-26 00:00:00,survey_comment,1.0,App stuck on loading screen for 5 minutes then closed.,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+1950,2024-01-17 00:00:00,survey_comment,5.0,"Five stars, the app is fantastic and reliable!!!!",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+1673,2024-01-11 00:00:00,survey_comment,1.0,Got charged for a subscription I cancelled last month.!!!!,negative,negative,Billing,Got charged for a subscription I cancelled last month
+2181,2024-03-11 00:00:00,survey_comment,5.0,"Best delivery service in my city, never had an issue",positive,positive,Delivery,"Best delivery service in my city, never had an issue"
+2698,2024-02-14 17:20:34,app_store_review,2.0,Le livreur etait tres impoli et la commande etait froide,neutral,negative,Other,Le livreur etait tres impoli et la commande etait froide
+1137,2024-02-26 00:00:00,app_store_review,3.0,Food was spilled all over the bag when it reached me,positive,negative,Delivery,Food was spilled all over the bag when it reached me
+2511,2024-03-25 00:00:00,app_store_review,5.0,"Perfect, the app froze again, what a wonderful feature",positive,negative,App Bug,"Perfect, the app froze again, what a wonderful feature"
+2309,2024-03-27 00:00:00,support_ticket,3.0,Notifications stopped working after the update.!!!!,negative,neutral,App Bug,Notifications stopped working after the update
+1629,2024-02-03 00:00:00,support_ticket,2.0,The invoice amount does not match what the app showed me.,neutral,negative,Billing,The invoice amount does not match what the app showed me
+1843,2024-03-24 00:00:00,survey_comment,5.0,"Great experience oooverall, food always fresh",positive,positive,Other,"Great experience oooverall, food always fresh"
+2160,2024-02-10 23:49:02,app_store_review,4.0,"Five stars, the app is fantastic and reliable.",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+1698,2024-02-07 00:00:00,survey_comment,3.0,The store staff was friendly when I picked up my order!!!!,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+1059,2024-02-25 00:00:00,app_store_review,2.0,Why is there a service fee I never agreed to on my bill.,negative,negative,Billing,Why is there a service fee I never agreed to on my bill
+1553,2024-11-03 00:00:00,support_ticket,5.0,"Best delivery service in my city, never had an issue.",positive,positive,Delivery,"Best delivery service in my city, never had an issue"
+2450,2024-12-01 00:00:00,support_ticket,2.0,Looogin button does nothing on the latest update,neutral,negative,App Bug,Looogin button does nothing on the latest update
+1573,2024-02-17 00:00:00,survey_comment,5.0,"Super easy to use and quick checkout, well done team.!!!!",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+2111,2024-01-17 00:00:00,support_ticket,5.0,"Great experience overall, food always fresh!!!!",positive,positive,Other,"Great experience overall, food always fresh"
+2491,2024-01-01 00:00:00,survey_comment,1.0,Driver could not find my building and just cancelled!!!!,negative,negative,Delivery,Driver could not find my building and just cancelled
+2037,2024-03-05 00:00:00,support_ticket,2.0,Food was spilled all over the bag when it reached me.,positive,negative,Delivery,Food was spilled all over the bag when it reached me
+1258,2024-03-05 00:00:00,support_ticket,3.0,Why is there a service fee I never agreed tooo on my bill,negative,neutral,Billing,Why is there a service fee I never agreed tooo on my bill
+2332,2024-03-06 07:05:48,app_store_review,2.0,Why is there a service fee I never agreed to on my bill!!!!,negative,negative,Billing,Why is there a service fee I never agreed to on my bill
+1963,2024-02-17 18:26:18,app_store_review,1.0,Notifications stopped working after the update!!!!,negative,negative,App Bug,Notifications stopped working after the update
+2529,2024-03-25 16:31:48,app_store_review,5.0,"Oh great, crashed again right at checkout, just love it",positive,negative,Billing,"Oh great, crashed again right at checkout, just love it"
+1012,2024-02-25 00:00:00,app_store_review,2.0,App keeps crashing every time I open the cart.,neutral,negative,App Bug,App keeps crashing every time I open the cart
+2528,2024-03-13 00:00:00,app_store_review,5.0,"Wonderful, charged me twice, exactly what I wanted today",positive,negative,Billing,"Wonderful, charged me twice, exactly what I wanted today"
+2281,2024-03-01 00:00:00,app_store_review,1.0,Payment failed but money got deducted from my account.,negative,negative,Billing,Payment failed but money got deducted from my account
+2207,2024-01-26 00:00:00,app_store_review,1.0,Login button does nothing on the latest update.,neutral,negative,App Bug,Login button does nothing on the latest update
+2497,2024-01-05 00:00:00,support_ticket,2.0,Driver could not find my building and just cancelled,negative,negative,Delivery,Driver could not find my building and just cancelled
+1479,2024-02-28 00:00:00,app_store_review,5.0,"Love this app, ordering is so smooth and fast.",positive,positive,App Bug,"Love this app, ordering is so smooth and fast"
+1783,2024-03-11 00:00:00,support_ticket,1.0,The new versiooon drains my battery so fast,neutral,positive,App Bug,The new versiooon drains my battery so fast
+2225,2024-01-13 00:00:00,support_ticket,5.0,"Best delivery service in my city, never had an issue!!!!",positive,positive,Delivery,"Best delivery service in my city, never had an issue"
+2462,2024-08-01 00:00:00,survey_comment,1.0,The map screen freezes and I cannot place an order,neutral,negative,App Bug,The map screen freezes and I cannot place an order
+1693,2024-03-05 00:00:00,support_ticket,3.0,"It is oookay, nothing special",negative,neutral,Other,"It is oookay, nothing special"
+1599,2024-02-02 00:00:00,app_store_review,3.0,"Average experience, could be better!!!!",positive,neutral,Other,"Average experience, could be better"
+2632,2024-01-06 06:33:53,survey_comment,3.0,test test test ignore,negative,neutral,Other,Test test test ignore
+2682,2024-01-01 20:36:10,survey_comment,1.0,"App bahut acchi hai, bahut fast hai",neutral,positive,App Bug,"App bahut acchi hai, bahut fast hai"
+1198,2024-03-13 00:00:00,support_ticket,3.0,"It is okay, nothing special!!!!",negative,neutral,Other,"It is okay, nothing special"
+2204,2024-01-10 00:00:00,app_store_review,3.0,"It is okay, nothing special",negative,neutral,Other,"It is okay, nothing special"
+1591,2024-03-16 00:00:00,survey_comment,3.0,"Average experience, could be better",positive,neutral,Other,"Average experience, could be better"
+2770,2024-03-15 00:00:00,survey_comment,3.0,Works fine for me most of the time,positive,neutral,Other,Works fine for me most of the time
+2787,2024-03-24 00:00:00,app_store_review,3.0,Works fine for me most of the time.,positive,neutral,Other,Works fine for me most of the time
+2199,2024-02-14 00:00:00,app_store_review,3.0,"Average experience, cooould be better",positive,neutral,Other,"Average experience, cooould be better"
+2637,2024-01-02 00:00:00,survey_comment,3.0,?????,neutral,neutral,Other,Customer feedback was not descriptive.
+2125,2024-01-25 00:00:00,support_ticket,3.0,oook i guess,neutral,neutral,Other,Oook i guess
+2658,2024-01-01 00:00:00,app_store_review,1.0,aaaaaaaaaaaaaaa,neutral,negative,Other,Aaaaaaaaaaaaaaa
+2194,2024-01-25 00:00:00,app_store_review,3.0,ok i guess,positive,neutral,Other,Ok i guess
+1314,2024-07-01 00:00:00,survey_comment,3.0,meh!!!!,negative,neutral,Other,Meh
+1078,,support_ticket,2.0,Waited twooo hours and the order was finally cancelled by the app. This is the first time.,negative,negative,App Bug,Waited twooo hours and the order was finally cancelled by the app
+1926,2024-05-02 00:00:00,app_store_review,1.0,CUSTOMER CARE KEPT ME ON HOLD FOR 40 MINUTES THEN DISCONNECTED. THIS IS THE FOURTH TIME.,positive,negative,Staff/Support,CUSTOMER CARE KEPT ME ON HOLD FOR 40 MINUTES THEN DISCONNECTED
+1516,2024-02-28 00:00:00,app_store_review,1.0,Custooomer care kept me on hold for 40 minutes then disconnected. This is the fourth time.,positive,negative,Staff/Support,Custooomer care kept me on hold for 40 minutes then disconnected
+1431,,support_ticket,3.0,Search bar shooows no results even for items that exist. This is the fourth time.,negative,neutral,App Bug,Search bar shooows no results even for items that exist
+1687,,survey_comment,2.0,Delivery person was rude and threw the bag on the floor. This is the first time.,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+2278,,support_ticket,2.0,Delivery persooon was rude and threw the bag on the floor. This is the second time.,negative,negative,Delivery,Delivery persooon was rude and threw the bag on the floor
+2175,,support_ticket,1.0,My order arrived almost an hour late and the food was cold. This is the first time.,neutral,negative,Delivery,My order arrived almost an hour late and the food was cold
+1345,2024-03-17 00:00:00,support_ticket,1.0,The store staff was friendly when I picked up my order. This is the second time.,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+1193,,support_ticket,2.0,Payment failed but money got deducted from my account. This is the second time.!!!!,negative,negative,Billing,Payment failed but money got deducted from my account
+1503,,app_store_review,1.0,Waited two hours and the order was finally cancelled by the app. This is the first time.,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+2062,,app_store_review,1.0,Why is there a service fee I never agreed to on my bill.!!!!,negative,negative,Billing,Why is there a service fee I never agreed to on my bill
+2387,2024-01-09 00:00:00,support_ticket,1.0,"Cannot add address, the save button is greyed out. This is the second time.",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+1041,,app_store_review,2.0,Thank you to thewho handled my complaint so well. This is the first time.,positive,negative,Other,Thank you to thewho handled my complaint so well
+2095,,app_store_review,2.0,Custooomer care kept me on hold for 40 minutes then disconnected,positive,negative,Staff/Support,Custooomer care kept me on hold for 40 minutes then disconnected
+1420,,app_store_review,2.0,Driver could not find my building and just cancelled. This is the third time.,negative,negative,Delivery,Driver could not find my building and just cancelled
+1452,2024-03-08 00:00:00,app_store_review,1.0,Customer care kept me on hold for 40 minutes then disconnected,positive,negative,Staff/Support,Customer care kept me on hold for 40 minutes then disconnected
+2008,2024-01-03 00:00:00,app_store_review,1.0,The suppooortvery helpful and solved my issue quickly. This is the second time.,positive,positive,Other,The suppooortvery helpful and solved my issue quickly
+2503,,app_store_review,4.0,"Fantastic service, only took two hours for cold food, amazing!!!!",positive,positive,Delivery,"Fantastic service, only took two hours for cold food, amazing"
+1043,2024-08-02 00:00:00,app_store_review,1.0,Customer care kept me on hold for 40 minutes then disconnected!!!!,positive,negative,Staff/Support,Customer care kept me on hold for 40 minutes then disconnected
+2006,2024-01-05 00:00:00,app_store_review,1.0,"I was charged twice for the same order, please refund the extra amount.",positive,negative,Billing,"I was charged twice for the same order, please refund the extra amount"
+1981,2024-03-16 00:00:00,support_ticket,1.0,"I was charged twice fooor the same order, please refund the extra amount",positive,negative,Billing,"I was charged twice fooor the same order, please refund the extra amount"
+2581,,support_ticket,2.0,"Driver was rude and items were missing, also the refund never came",negative,negative,Billing,"Driver was rude and items were missing, also the refund never came"
+2583,2024-02-25 07:52:32,support_ticket,1.0,Order came late AND I was charged a delivery fee that should have been free,positive,negative,Billing,Order came late AND I was charged a delivery fee that should have been free
+2101,2024-01-26 00:00:00,support_ticket,1.0,Nooobody from support replied to my three emails. This is the fourth time.,positive,negative,Staff/Support,Nooobody from support replied to my three emails
+2092,2024-01-23 00:00:00,support_ticket,1.0,"Cannot add address, the save button is greyed out.",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+2234,2024-01-19 03:48:15,survey_comment,1.0,Nobody from support replied to my three emails,positive,negative,Staff/Support,Nobody from support replied to my three emails
+2386,,survey_comment,3.0,The stooore staff was friendly when I picked up my order,positive,positive,Staff/Support,The stooore staff was friendly when I picked up my order
+2771,2024-02-14 00:00:00,app_store_review,1.0,"Cannot add address, the save button is greyed out",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+2264,,support_ticket,3.0,Chat suppooort gave me copy paste answers that did not help,negative,neutral,Other,Chat suppooort gave me copy paste answers that did not help
+2293,,survey_comment,1.0,Login button does nothing on the latest update!!!!,neutral,negative,App Bug,Login button does nothing on the latest update
+1604,,survey_comment,2.0,Order marked delivered but nooothing arrived at my place,neutral,negative,Other,Order marked delivered but nooothing arrived at my place
+2677,,survey_comment,2.0,La aplicacion se cierra sola cada vez que intento pagar,neutral,negative,Other,La aplicacion se cierra sola cada vez que intento pagar
+1939,2024-02-05 00:00:00,app_store_review,1.0,The store staff was friendly when I picked up my order.,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+2625,,support_ticket,3.0,[EMOJI FEEDBACK] positive feedback / thumbs up,positive,neutral,Billing,[EMOJI FEEDBACK] positive feedback / thumbs up
+1126,,survey_comment,3.0,Login button does nothing on the latest update.!!!!,neutral,negative,App Bug,Login button does nothing on the latest update
+1404,2024-01-20 00:00:00,survey_comment,1.0,"Cannot add address, the save button is greyed out!!!!",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+1010,,support_ticket,1.0,Search bar shows no results even for items that exist.,negative,negative,App Bug,Search bar shows no results even for items that exist
+1641,2024-03-17 00:00:00,app_store_review,1.0,Thank yooou to thewho handled my complaint so well,positive,negative,Other,Thank yooou to thewho handled my complaint so well
+2670,,support_ticket,1.0,Pedido llego tarde y faltaban articulos,neutral,negative,Other,Pedido llego tarde y faltaban articulos
+2628,,survey_comment,1.0,asdkjfh askjdfh kjsdf,neutral,negative,Other,Asdkjfh askjdfh kjsdf
+1558,,support_ticket,3.0,Works fine for me most of the time!!!!,positive,neutral,Other,Works fine for me most of the time
+2452,2024-01-26 11:50:05,support_ticket,,"Double deduction on my card for order, need this reversed asap. This is the fourth time.",neutral,neutral,Billing,"Double deduction on my card for order, need this reversed asap"
+2792,,survey_comment,1.0,Customer care kept me on hold for 40 minutes then disconnected. This is the third time.,positive,negative,Staff/Support,Customer care kept me on hold for 40 minutes then disconnected
+1888,2024-01-23 00:00:00,survey_comment,,The invoice amount does not match what the app showed me. This is the first time.!!!!,neutral,neutral,Billing,The invoice amount does not match what the app showed me
+2642,2024-03-11 13:26:03,survey_comment,,[EMOJI FEEDBACK] very angry / extremely dissatisfied (repeated 4x),negative,neutral,Billing,[EMOJI FEEDBACK] very angry / extremely dissatisfied (repeated 4x)
+2422,2024-03-19 17:56:57,survey_comment,,Order marked delivered but nothing arrived at my place. This is the third time.,neutral,neutral,Other,Order marked delivered but nothing arrived at my place
+2169,2024-02-16 00:00:00,survey_comment,,App stuck on loading screen for 5 minutes then closed. This is the first time.,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+2049,2024-04-01 00:00:00,support_ticket,,Got charged for a subscription I cancelled last month. This is the first time.,negative,negative,Billing,Got charged for a subscription I cancelled last month
+1598,2024-01-15 00:00:00,support_ticket,,Delivery person was rude and threw the bag on the floor.!!!!,negative,negative,Delivery,Delivery person was rude and threw the bag on the floor
+1143,2024-02-08 00:00:00,survey_comment,,LOGIN BUTTON DOES NOTHING ON THE LATEST UPDATE. THIS IS THE FOURTH TIME.,neutral,negative,App Bug,LOGIN BUTTON DOES NOTHING ON THE LATEST UPDATE
+1677,2024-01-06 00:00:00,survey_comment,,"Items were missing frooom my delivery, got only half the order",negative,negative,Delivery,"Items were missing frooom my delivery, got only half the order"
+1318,2024-01-13 00:00:00,support_ticket,,"Cannot add address, the save button is greyed out. This is the fourth time.",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+2121,,app_store_review,1.0,The store staff was friendly when I picked up my order. This is the first time.,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+1178,2024-02-17 10:11:29,survey_comment,,"Best delivery service in my city, never had an issue. This is the third time.",positive,positive,Delivery,"Best delivery service in my city, never had an issue"
+1475,2024-02-03 00:00:00,support_ticket,,"Cannot add address, the save button is greyed out. This is the first time.",positive,negative,App Bug,"Cannot add address, the save button is greyed out"
+2143,2024-03-09 00:00:00,survey_comment,,"Great experience overall, food always fresh. This is the second time.",positive,positive,Other,"Great experience overall, food always fresh"
+1646,2024-03-09 00:00:00,survey_comment,,"Best delivery service in my city, never had an issue. This is the second time.",positive,positive,Delivery,"Best delivery service in my city, never had an issue"
+1968,2024-02-19 00:00:00,support_ticket,,Coupon SAVE50 did not apply at checkout and I paid full price!!!!,neutral,neutral,Billing,Coupon SAVE50 did not apply at checkout and I paid full price
+1096,2024-02-27 09:47:55,support_ticket,,Notifications stopped working after the update. This is the third time.,negative,neutral,App Bug,Notifications stopped working after the update
+1321,2024-02-24 00:00:00,survey_comment,,"Five stars, the app is fantastic and reliable. This is the second time.",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+1578,2024-03-19 10:26:12,support_ticket,,"Super easy to use and quick checkout, well done team. This is the first time.",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+1036,2024-01-09 00:00:00,survey_comment,,Search bar shooows no results even for items that exist,negative,neutral,App Bug,Search bar shooows no results even for items that exist
+1765,2024-01-06 08:46:11,survey_comment,,Noootifications stopped working after the update,negative,neutral,App Bug,Noootifications stopped working after the update
+1202,2024-03-08 18:20:36,support_ticket,,Search bar shows no results even for items that exist.!!!!,negative,neutral,App Bug,Search bar shows no results even for items that exist
+2226,2024-03-04 00:00:00,support_ticket,,"Love this app, ordering is so smooth and fast!!!!",positive,positive,App Bug,"Love this app, ordering is so smooth and fast"
+2398,2024-02-12 00:00:00,support_ticket,,The invoooice amount does not match what the app showed me,neutral,neutral,App Bug,The invoooice amount does not match what the app showed me
+2716,,app_store_review,5.0,Why is there a service fee I never agreed to on my bill,negative,positive,Billing,Why is there a service fee I never agreed to on my bill
+2362,2024-02-01 00:00:00,survey_comment,,The supportvery helpful and solved my issue quickly.,positive,positive,Staff/Support,The supportvery helpful and solved my issue quickly
+1820,2024-03-06 00:00:00,survey_comment,,Food was spilled all over the bag when it reached me.!!!!,positive,negative,Delivery,Food was spilled all over the bag when it reached me
+1847,,app_store_review,1.0,THANK YOU TO THEWHO HANDLED MY COMPLAINT SO WELL,positive,negative,Other,THANK YOU TO THEWHO HANDLED MY COMPLAINT SO WELL
+2605,2024-01-06 00:00:00,survey_comment,,Do you have any job openings for delivery partners in Pune,neutral,neutral,Delivery,Do you have any job openings for delivery partners in Pune
+1554,2024-09-01 00:00:00,support_ticket,,Driver could not find my building and just cancelled.,negative,negative,Delivery,Driver could not find my building and just cancelled
+1254,2024-03-03 00:00:00,survey_comment,,"Super easy to use and quick checkout, well done team",positive,positive,Billing,"Super easy to use and quick checkout, well done team"
+2606,2024-03-22 00:00:00,survey_comment,,What are your office timings on weekends,neutral,neutral,Other,What are your office timings on weekends
+1726,2024-03-03 00:00:00,support_ticket,,Thank you to thewho handled my complaint so well.,positive,neutral,Other,Thank you to thewho handled my complaint so well
+1108,,support_ticket,1.0,The supportvery helpful and solved my issue quickly,positive,positive,Staff/Support,The supportvery helpful and solved my issue quickly
+2616,2024-03-11 00:00:00,survey_comment,,"Random question, who designed your logo it looks nice",positive,neutral,Other,"Random question, who designed your logo it looks nice"
+2609,2024-03-15 00:00:00,survey_comment,,Is there a referral program for inviting friends,positive,neutral,Other,Is there a referral program for inviting friends
+1927,2024-02-19 00:00:00,survey_comment,,Got charged for a subscription I cancelled last month!!!!,negative,negative,Billing,Got charged for a subscription I cancelled last month
+1904,2024-02-17 00:00:00,support_ticket,,ok i guess!!!!,positive,neutral,Other,Ok i guess
+2476,,support_ticket,,Delivery persooon was rude and threw the bag on the floor. This is the fourth time.,negative,negative,Delivery,Delivery persooon was rude and threw the bag on the floor
+2794,,support_ticket,,Delivery persooon was rude and threw the bag on the floor. This is the fourth time..,negative,negative,Delivery,Delivery persooon was rude and threw the bag on the floor
+1761,,survey_comment,,"Package was left at the wrong door, I never received it. This is the second time.",negative,negative,Delivery,"Package was left at the wrong door, I never received it"
+1481,,survey_comment,,The store staff was friendly when I picked up my order. This is the third time.!!!!,positive,positive,Staff/Support,The store staff was friendly when I picked up my order
+1696,,support_ticket,,"Five stars, the app is fantastic and reliable. This is the third time.",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+1147,,survey_comment,,THE MAP SCREEN FREEZES AND I CANNOT PLACE AN ORDER.,neutral,negative,App Bug,THE MAP SCREEN FREEZES AND I CANNOT PLACE AN ORDER
+2001,,survey_comment,,Payment failed but money got deducted from my account,negative,negative,Billing,Payment failed but money got deducted from my account
+2164,2024-01-01 00:00:00,app_store_review,,App stuck on loading screen for 5 minutes then closed. This is the second time.!!!!,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+2208,2024-02-01 00:00:00,app_store_review,,Chat support gave me copy paste answers that did not help. This is the first time.,positive,neutral,Staff/Support,Chat support gave me copy paste answers that did not help
+1324,2024-12-01 00:00:00,app_store_review,,Waited two hours and the order was finally cancelled by the app,negative,negative,App Bug,Waited two hours and the order was finally cancelled by the app
+1919,2024-03-06 00:00:00,app_store_review,,Got charged for a subscription I cancelled last month. This is the third time.,negative,negative,Billing,Got charged for a subscription I cancelled last month
+2810,2024-02-17 00:00:00,app_store_review,,The new version drains my battery so fast. This is the fourth time.,neutral,positive,App Bug,The new version drains my battery so fast
+2409,2024-03-21 00:00:00,app_store_review,,"Five stars, the app is fantastic and reliable. This is the fourth time.",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"
+2610,2024-02-03 00:00:00,app_store_review,,Please add more vegan restaurants to the platform,positive,neutral,Other,Please add more vegan restaurants to the platform
+2156,2024-01-24 00:00:00,app_store_review,,"Package was left at the wrong door, I never received it!!!!",negative,negative,Delivery,"Package was left at the wrong door, I never received it"
+1527,2024-02-15 00:00:00,app_store_review,,Notifications stopped working after the update,negative,neutral,App Bug,Notifications stopped working after the update
+1238,2024-02-11 06:33:30,app_store_review,,The map screen freezes and I cannot place an order!!!!,negative,negative,App Bug,The map screen freezes and I cannot place an order
+2182,2024-02-24 00:00:00,app_store_review,,App stuck on loading screen for 5 minutes then closed!!!!,negative,negative,App Bug,App stuck on loading screen for 5 minutes then closed
+1751,2024-01-10 00:00:00,app_store_review,,Driver cooould not find my building and just cancelled,negative,negative,Delivery,Driver cooould not find my building and just cancelled
+1695,2024-02-02 00:00:00,app_store_review,,"Five stars, the app is fantastic and reliable",positive,positive,App Bug,"Five stars, the app is fantastic and reliable"

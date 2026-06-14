@@ -1,0 +1,91 @@
+rows: 1810
+cols: 5
+types: {'id': dtype('int64'), 'timestamp': dtype('O'), 'source': dtype('O'), 'rating': dtype('float64'), 'feedback_text': dtype('O')}
+sample_20:
+        id            timestamp            source  rating                                                                             feedback_text
+1370  2003  2024-02-20 07:37:32    support_ticket     2.0          Food was spilled all over the bag when it reached me - my pizza order in Kolkata
+65    2326       March 11, 2024    survey_comment     1.0  Waited two hours and the order was finally cancelled by the app. This is the third time.
+1289  1935            06-Jan-24    support_ticket     3.0                                                                                       meh
+941   1094           03/08/2024    survey_comment     5.0                  Great experience overall, food always fresh Agent Meera was handling it.
+1067  1944           21/02/2024    support_ticket     1.0                                   Delivery person was rude and threw the bag on the floor
+610   1911           01/08/2024    support_ticket     NaN                      Best delivery service in my city, never had an issue (order #251141)
+426   2744  2024-01-06 14:56:56    survey_comment     NaN                                                                                          
+1729  1879           Jan 8 2024    support_ticket     5.0                             Five stars, the app is fantastic and reliable (order #996398)
+414   1956                  NaN    support_ticket     3.0                        Waited two hours and the order was finally cancelled by the app   
+976   1668     January 26, 2024    survey_comment     1.0        App stuck on loading screen for 5 minutes then closed Agent Meera was handling it.
+354   1659  2024-03-16 13:59:53    survey_comment     1.0      The store staff was friendly when I picked up my order - my pizza order in Bangalore
+849   1208    February 24, 2024  app_store_review     1.0                             App keeps crashing every time I open the cart (order #299254)
+518   1462            15-Mar-24  app_store_review     1.0                      Driver could not find my building and just cancelled (order #318877)
+188   1386  2024-03-18 02:19:13    support_ticket     1.0              Items were missing from my delivery, got only half the order (order #105274)
+497   2544            09-Feb-24    survey_comment     1.0                  App crashed during payment and then it still deducted money from my card
+583   2240          Jan 11 2024    survey_comment     2.0           Cannot add address, the save button is greyed out - my sushi order in Bangalore
+1788  1871            03-Mar-24    support_ticket     2.0     Items were missing from my delivery, got only half the order - my pizza order in Pune
+711   1854          Mar 20 2024    support_ticket     2.0                   Why is there a service fee I never agreed to on my bill (order #973073)
+798   2690            02-Feb-24  app_store_review     2.0                                    Mera refund abhi tak nahi aaya, bahut bura service hai
+1204  2041           2024-02-28    support_ticket     NaN                             Five stars, the app is fantastic and reliable (order #128673)
+
+missing:
+id                 0
+timestamp        223
+source             0
+rating           439
+feedback_text     10
+missing perc:
+id                0.000000
+timestamp        12.320442
+source            0.000000
+rating           24.254144
+feedback_text     0.552486
+
+timestamp unique formats (approx - just unique values sample):
+667              Mar 6 2024
+1577         March 23, 2024
+1636        January 5, 2024
+449          March 27, 2024
+119              Mar 9 2024
+1752             03/20/2024
+1532             01/24/2024
+1540    2024-01-11 19:14:46
+1548             2024-03-19
+504           March 8, 2024
+452        January 23, 2024
+1351             01/07/2024
+197              01/18/2024
+1357              09-Mar-24
+1179             17/03/2024
+1302             2024-02-21
+406     2024-03-06 04:22:41
+492               17-Jan-24
+33              Mar 19 2024
+34                10-Jan-24
+
+sources:
+{'app_store_review': 666, 'support_ticket': 573, 'survey_comment': 571}
+
+ratings:
+{nan: 439, 1.0: 394, 2.0: 386, 3.0: 332, 5.0: 196, 4.0: 63}
+
+exact duplicates: 0
+text duplicates: 712
+top repeated text:
+Average experience, could be better                                            42
+meh                                                                            38
+Works fine for me most of the time                                             38
+ok i guess                                                                     32
+It is okay, nothing special                                                    30
+App crashed during payment and then it still deducted money from my card       15
+App bahut acchi hai, bahut fast hai                                            11
+Order came late AND I was charged a delivery fee that should have been free    11
+Random question, who designed your logo it looks nice                          11
+Great experience overall, food always fresh                                    11
+
+length of texts (percentiles):
+count    1800.000000
+mean       62.398333
+std        22.722305
+min         1.000000
+25%        53.000000
+50%        69.000000
+75%        79.000000
+max       101.000000
+
